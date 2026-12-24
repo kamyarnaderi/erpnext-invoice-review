@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/pyproject.toml
+!/invoice_review/
+!/invoice_review/*.py
+!/tests/
+!/tests/test_*.py
+!/integration/
+!/integration/run.sh
+!/integration/site_test.py
+!/docs/
+!/docs/*.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml

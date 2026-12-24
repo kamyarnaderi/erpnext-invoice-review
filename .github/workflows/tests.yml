@@ -18,6 +18,7 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: python -m pip install .
       - run: cd "$RUNNER_TEMP" && python -m invoice_review
+      - run: python -m examples.check
   site:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest

@@ -15,3 +15,9 @@
 !/.github/
 !/.github/workflows/
 !/.github/workflows/tests.yml
+
+!/CONTRIBUTING.md
+!/examples/
+!/examples/check.py
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/feedback.md

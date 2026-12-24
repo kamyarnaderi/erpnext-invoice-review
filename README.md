@@ -6,6 +6,24 @@ A reviewer approves two hours of service at EUR 50 per hour. Someone changes the
 
 This Python library identifies the exact fields that changed between review and submission of a standard ERPNext Sales Invoice. A caller can use the result to request a second review. Messages contain field paths only.
 
+## Try payment terms
+
+Move one installment by a day. The invoice amount stays fixed and the review points to one date.
+
+| Component | Tested environment |
+| --- | --- |
+| Runtime | Python 3.10+ · CI on 3.10 and 3.13 |
+| Integration | ERPNext v16 in `frappe/erpnext:v16.64.1` |
+
+Run the [example](examples/check.py) from the repository root inside a fresh virtual environment. It uses only generated inputs.
+
+```sh
+python -m pip install .
+python -m examples.check
+```
+
+[Contribution guide](CONTRIBUTING.md) · [Roadmap](#roadmap) · [Test runs](https://github.com/kamyarnaderi/erpnext-invoice-review/actions) · [Give feedback](https://github.com/kamyarnaderi/erpnext-invoice-review/issues/new?template=feedback.md)
+
 ## Try it locally
 
 From the repository root with Python 3.10 or later, run the synthetic example and tests. They have no third-party dependencies.
@@ -53,3 +71,10 @@ The [disposable integration test](integration/site_test.py) uses a real ERPNext 
 ## Contributions
 
 Start with two invented drafts and a test for a change that matters to reviewers. Explain why the change warrants a fresh review. Keep real invoices, customer details, screenshots, logs and company documents out of the repository and issue tracker.
+
+## Roadmap
+
+- [ ] Document a synthetic two-installment split with an unchanged total.
+- [ ] Compare snapshots across a real save and reload in an isolated site.
+
+These are proposed changes. Please discuss scope in an issue before starting a larger change.
